@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#02040a" />
+    <title>Three.js Rubik Explode</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="flash" aria-hidden="true"></div>
+    <div class="scanline" aria-hidden="true"></div>
+    <div id="hud">
+      <header>
+        <span class="pulse"></span>
+        <span>RUBIK // SPATIAL SYSTEM</span>
+      </header>
+      <div class="readout">
+        <div><span>MODE</span><strong id="mode">IDLE</strong></div>
+        <div><span>CAMERA</span><strong id="camera-mode">CINEMATIC</strong></div>
+        <div><span>CONTROL</span><strong id="control-mode">AUTO</strong></div>
+        <div><span>TUMBLE</span><strong id="tumble-mode">OFF</strong></div>
+        <div><span>INERTIA</span><strong id="inertia-mode">OFF</strong></div>
+        <div><span>ORBIT</span><strong id="orbit-mode">ON</strong></div>
+      </div>
+      <div class="keys">
+        <p><b>LEFT DRAG</b> 魔方自由翻滚　<b>RIGHT DRAG</b> 相机环绕　<b>WHEEL</b> 缩放</p>
+        <p><b>T</b> 无限翻滚　<b>O</b> 相机环绕开关　<b>2×CLICK</b> 重置</p>
+        <p><b>E</b> 爆炸　<b>A</b> 聚合　<b>R</b> 普通旋转　<b>X</b> 重置　<b>SPACE</b> 暂停</p>
+        <p><b>1–5</b> 固定视角　<b>6</b> 360° 环绕　<b>7</b> 电影镜头　<b>C</b> 切换</p>
+        <p><b>F</b> 全屏　<b>H</b> 隐藏界面</p>
+      </div>
+    </div>
+    <div class="corner corner-tl"></div>
+    <div class="corner corner-br"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
